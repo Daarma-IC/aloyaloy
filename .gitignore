@@ -1,1 +1,60 @@
+# ============================================================================
+#  Monorepo .gitignore (Android/KMP, Arduino/ESP32, Web/Node, Python/ML, OS)
+# ============================================================================
+
+# --- OS & Editor / IDE ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+.idea/
+.idea.bak/
+*.iml
+.vscode/*
+!.vscode/c_cpp_properties.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Browser Debug Profiles, Previews & PIDs ---
+.chrome-*/
+.edge-*/
+*.pid
+apps/nusamesh/preview-*.png
+apps/nusamesh/preview-*.jpg
+apps/nusamesh/map-html-test.png
+apps/nusamesh/web-preview*
+
+# --- Android / Kotlin / Gradle ---
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.hprof
+captures/
+*.jks
+*.keystore
+
+# --- Firmware / Arduino / PlatformIO ---
+firmware/.build-*/
+firmware/build/
+.pio/
+*.elf
+*.bin
+*.map
+
+# --- Node / Web ---
+node_modules/
+dist/
+.vite/
+
+# --- Python / Jupyter ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Research / Incomplete Downloads ---
+/research/nusasurvey/research/incomplete-downloads/
 /systems/nusasurvey/research/incomplete-downloads/
